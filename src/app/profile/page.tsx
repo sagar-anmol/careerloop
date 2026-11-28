@@ -384,7 +384,7 @@ export default function CandidateProfileDashboardPage() {
                         id: "mains_exam",
                         label: "Mains Exam",
                         icon: Award,
-                        badge: "Server-verified",
+                        badge: !demoStatusLoaded ? "Checking…" : isDemoCompleted ? "Active" : "Locked 🔒",
                       },
                       { id: "mock_tests", label: "Mock Test Series", icon: FileText },
                       { id: "dossier", label: "Verified Dossier", icon: FileText },
@@ -501,7 +501,7 @@ export default function CandidateProfileDashboardPage() {
                   id: "mains_exam",
                   label: "Mains Exam",
                   icon: Award,
-                  badge: "Server-verified",
+                  badge: !demoStatusLoaded ? "Checking…" : isDemoCompleted ? "Active" : "Locked 🔒",
                 },
                 { id: "mock_tests", label: "Weekly Mocks & Scores", icon: FileText, badge: "Weekly" },
                 { id: "dossier", label: "Resume & Dossier Audit", icon: FileText, badge: "Verified" },
@@ -545,7 +545,7 @@ export default function CandidateProfileDashboardPage() {
 
             <div className="p-3 bg-slate-50 rounded-b-lg">
               <div className="flex items-center justify-between text-xs mb-1.5 text-slate-600">
-                <span className="font-medium">Proctored Assessment Attempts</span>
+                <span className="font-medium">Mains Exam Attempts</span>
                 <span className="font-mono text-slate-800">{mainsAttemptsUsed} / 2</span>
               </div>
               <div className="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
