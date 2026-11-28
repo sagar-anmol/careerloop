@@ -741,12 +741,15 @@ export function MuiOnboardingModal({
                 helperText={formErrors.domain}
                 required
               >
+                <MenuItem value="Matriculation (10th Standard / SSC)">Matriculation (10th Standard / SSC)</MenuItem>
+                <MenuItem value="Intermediate (10+2 / 12th / HSC)">Intermediate (10+2 / 12th / HSC)</MenuItem>
                 <MenuItem value="Diploma (Mechanical / Automobile / Tech)">Diploma (Mechanical / Automobile / Tech)</MenuItem>
                 <MenuItem value="Diploma (Electrical / Electronics)">Diploma (Electrical / Electronics)</MenuItem>
                 <MenuItem value="ITI (Fitter / Turner / Machinist / CNC)">ITI (Fitter / Turner / Machinist / CNC)</MenuItem>
                 <MenuItem value="B.E. / B.Tech (Mechanical / Automobile)">B.E. / B.Tech (Mechanical / Automobile)</MenuItem>
                 <MenuItem value="B.E. / B.Tech (Electrical / Electronics / CS)">B.E. / B.Tech (Electrical / Electronics / CS)</MenuItem>
                 <MenuItem value="General Graduate (BA / B.Com / B.Sc)">General Graduate (BA / B.Com / B.Sc)</MenuItem>
+                <MenuItem value="Post Graduate / Master's Degree">Post Graduate / Master's Degree</MenuItem>
               </TextField>
 
               <TextField

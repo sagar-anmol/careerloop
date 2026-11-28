@@ -266,6 +266,10 @@ export function OnboardingModal({
                   onChange={(e) => setCandidateInfo({ ...candidateInfo, qualification: e.target.value })}
                   className="w-full h-9.5 px-3 rounded-xl border border-border bg-card text-xs focus:ring-2 focus:ring-blue-600 focus:outline-none"
                 >
+                  <option value="Matriculation (10th Standard / SSC)">Matriculation (10th Standard / SSC)</option>
+                  <option value="Intermediate (10+2 / 12th / HSC)">Intermediate (10+2 / 12th / HSC)</option>
+                  <option value="Diploma / Polytechnic">Diploma / Polytechnic</option>
+                  <option value="ITI / Vocational">ITI / Vocational</option>
                   <option value="B.Tech / B.E. (Computer Science / IT)">B.Tech / B.E. (CSE / IT)</option>
                   <option value="B.Tech / B.E. (Other Branches)">B.Tech / B.E. (Other Engineering)</option>
                   <option value="BCA / MCA / B.Sc Computer Science">BCA / MCA / B.Sc CS</option>
